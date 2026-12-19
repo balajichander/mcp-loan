@@ -1,0 +1,13 @@
+# Python தானாக உருவாக்கும் files
+__pycache__/
+*.pyc
+
+# Passwords / secrets (பின்னாளில் வரும்)
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Claude Code-ன் உங்கள் சொந்த settings
+.claude/

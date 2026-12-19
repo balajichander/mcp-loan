@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vgro-loan": {
+      "command": "python",
+      "args": ["D:\\ai-learning\\mcp-loan\\loan_server.py"]
+    }
+  }
+}
